@@ -1,14 +1,19 @@
-#### ISUCON公式
+### ISUCON公式
 
 * [ISUCON11 まとめ](https://isucon.net/archives/55821036.html)
 * [ISUCON11 参加規約](https://isucon.net/archives/55857411.html)
 * [ISUCON11 予選レギュレーション](https://isucon.net/archives/55854734.html)
 
+### 最初にやること
 
-#### 役立つツール
+[[最初にやること|最初にやること]]
+
+### 役立つツール
 
 * [aｌｐ](https://github.com/tkuchiki/alp/blob/master/README.ja.md)
 * [kataribe](https://github.com/matsuu/kataribe)
+
+
 
 #### そのほかやっておくとよさそうなこと
 
